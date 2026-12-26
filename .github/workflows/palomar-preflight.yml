@@ -1,4 +1,4 @@
-name: Palomar mechanical preflight
+name: Palomar mechanical preflight for conditional
 on:
   workflow_dispatch:
     inputs:
