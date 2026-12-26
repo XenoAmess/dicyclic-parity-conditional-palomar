@@ -1,0 +1,476 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. These results cover the finite nullity law, its moments and the corrected conditional test at each level.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Groups / Dicyclic.Inversion.Base.minus"
+      lean: Dicyclic.Inversion.Base.minus
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.inner_sub"
+      lean: Dicyclic.Inversion.inner_sub
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_base"
+      lean: Dicyclic.Flags.move_base
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_dbl"
+      lean: Dicyclic.Flags.move_dbl
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_soc"
+      lean: Dicyclic.Flags.move_soc
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.prune"
+      lean: Dicyclic.Types.prune
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.masks_cover"
+      lean: Dicyclic.Types.masks_cover
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_pos"
+      lean: Dicyclic.Tails.q_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_nn"
+      lean: Dicyclic.Tails.q_nn
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_mono"
+      lean: Dicyclic.Tails.q_mono
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_one"
+      lean: Dicyclic.Tails.q_one
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_pos"
+      lean: Dicyclic.Tails.P_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.sum_left"
+      lean: Dicyclic.Tails.sum_left
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.sum_right"
+      lean: Dicyclic.Tails.sum_right
+      module: Solution
+      status: proved
+    - source: "Variation / Dicyclic.Variation.outside"
+      lean: Dicyclic.Variation.outside
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.add_comm"
+      lean: Dicyclic.MatrixHit.add_comm
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.add_assoc"
+      lean: Dicyclic.MatrixHit.add_assoc
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.add_twice"
+      lean: Dicyclic.MatrixHit.add_twice
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.eq_iff"
+      lean: Dicyclic.MatrixHit.eq_iff
+      module: Solution
+      status: proved
+    - source: "MatrixHit / Dicyclic.MatrixHit.vectors_translation"
+      lean: Dicyclic.MatrixHit.vectors_translation
+      module: Solution
+      status: proved
+    - source: "FlagCount / Dicyclic.Flags.outside"
+      lean: Dicyclic.Flags.outside
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.product_size"
+      lean: Dicyclic.NullLaw.product_size
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.ratio_cancel"
+      lean: Dicyclic.NullLaw.ratio_cancel
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.product_error"
+      lean: Dicyclic.NullLaw.product_error
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.cross_iff"
+      lean: Dicyclic.NullLaw.cross_iff
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.joint_swap"
+      lean: Dicyclic.NullLaw.joint_swap
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.joint_map_right"
+      lean: Dicyclic.NullLaw.joint_map_right
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.joint_map"
+      lean: Dicyclic.NullLaw.joint_map
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.bad_card"
+      lean: Dicyclic.NullLaw.bad_card
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.good_pos"
+      lean: Dicyclic.NullLaw.good_pos
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.ker_power"
+      lean: Dicyclic.NullLaw.ker_power
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.nullity_spec"
+      lean: Dicyclic.NullLaw.nullity_spec
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.common_law"
+      lean: Dicyclic.NullLaw.common_law
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.pmf_nn"
+      lean: Dicyclic.NullLaw.pmf_nn
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.total_cast"
+      lean: Dicyclic.NullLaw.total_cast
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.pmf_weighted"
+      lean: Dicyclic.NullLaw.pmf_weighted
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.pmf_total"
+      lean: Dicyclic.NullLaw.pmf_total
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.regular_scale"
+      lean: Dicyclic.NullLaw.regular_scale
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.regular_sum"
+      lean: Dicyclic.NullLaw.regular_sum
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.average_regular"
+      lean: Dicyclic.NullLaw.average_regular
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.mat_prob"
+      lean: Dicyclic.NullLaw.mat_prob
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.sub_pos"
+      lean: Dicyclic.NullLaw.sub_pos
+      module: Solution
+      status: proved
+    - source: "NullLaw / Dicyclic.NullLaw.common_error"
+      lean: Dicyclic.NullLaw.common_error
+      module: Solution
+      status: proved
+    - source: "NullMoments / Dicyclic.NullMoments.model"
+      lean: Dicyclic.NullMoments.model
+      module: Solution
+      status: proved
+    - source: "NullMoments / Dicyclic.NullMoments.plane_count"
+      lean: Dicyclic.NullMoments.plane_count
+      module: Solution
+      status: proved
+    - source: "NullMoments / Dicyclic.NullMoments.factor_inclusion"
+      lean: Dicyclic.NullMoments.factor_inclusion
+      module: Solution
+      status: proved
+    - source: "NullMoments / Dicyclic.NullMoments.annihilation"
+      lean: Dicyclic.NullMoments.annihilation
+      module: Solution
+      status: proved
+    - source: "NullMoments / Dicyclic.NullMoments.incidences"
+      lean: Dicyclic.NullMoments.incidences
+      module: Solution
+      status: proved
+    - source: "NullMoments / Dicyclic.NullMoments.total"
+      lean: Dicyclic.NullMoments.total
+      module: Solution
+      status: proved
+    - source: "NullMoments / Dicyclic.NullMoments.expectation"
+      lean: Dicyclic.NullMoments.expectation
+      module: Solution
+      status: proved
+    - source: "NullMoments / Dicyclic.NullMoments.law_moment"
+      lean: Dicyclic.NullMoments.law_moment
+      module: Solution
+      status: proved
+    - source: "LiftMaps / Dicyclic.LiftMaps.Target.eq_iff"
+      lean: Dicyclic.LiftMaps.Target.eq_iff
+      module: Solution
+      status: proved
+    - source: "LiftMaps / Dicyclic.LiftMaps.mod_linear"
+      lean: Dicyclic.LiftMaps.mod_linear
+      module: Solution
+      status: proved
+    - source: "LiftMaps / Dicyclic.LiftMaps.linear_diff"
+      lean: Dicyclic.LiftMaps.linear_diff
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sum_eq"
+      lean: Dicyclic.KernelLaw.sum_eq
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sum_zero"
+      lean: Dicyclic.KernelLaw.sum_zero
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sum_swap"
+      lean: Dicyclic.KernelLaw.sum_swap
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.single"
+      lean: Dicyclic.KernelLaw.single
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.rs_eq"
+      lean: Dicyclic.KernelLaw.rs_eq
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.rs_nat"
+      lean: Dicyclic.KernelLaw.rs_nat
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_norm"
+      lean: Dicyclic.KernelLaw.sel_norm
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_const"
+      lean: Dicyclic.KernelLaw.sel_const
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_congr"
+      lean: Dicyclic.KernelLaw.sel_congr
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_mono"
+      lean: Dicyclic.KernelLaw.sel_mono
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_mul"
+      lean: Dicyclic.KernelLaw.sel_mul
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_add"
+      lean: Dicyclic.KernelLaw.sel_add
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_swap"
+      lean: Dicyclic.KernelLaw.sel_swap
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_cast"
+      lean: Dicyclic.KernelLaw.sel_cast
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_one"
+      lean: Dicyclic.KernelLaw.sel_one
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_event"
+      lean: Dicyclic.KernelLaw.sel_event
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.avg_unit"
+      lean: Dicyclic.KernelLaw.avg_unit
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.avg_event"
+      lean: Dicyclic.KernelLaw.avg_event
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.avg_constant"
+      lean: Dicyclic.KernelLaw.avg_constant
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.avg_close"
+      lean: Dicyclic.KernelLaw.avg_close
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.unsigned_list"
+      lean: Dicyclic.KernelLaw.unsigned_list
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_swap_sum"
+      lean: Dicyclic.KernelLaw.sel_swap_sum
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.histogram"
+      lean: Dicyclic.KernelLaw.histogram
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.tv_left"
+      lean: Dicyclic.KernelLaw.tv_left
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.tv_weighted"
+      lean: Dicyclic.KernelLaw.tv_weighted
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.sel_product"
+      lean: Dicyclic.KernelLaw.sel_product
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.last_unit"
+      lean: Dicyclic.KernelLaw.last_unit
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.trial_unit"
+      lean: Dicyclic.KernelLaw.trial_unit
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.matrix_prob"
+      lean: Dicyclic.KernelLaw.matrix_prob
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.last_nat"
+      lean: Dicyclic.KernelLaw.last_nat
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.fixed_unit"
+      lean: Dicyclic.KernelLaw.fixed_unit
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.full_meet"
+      lean: Dicyclic.KernelLaw.full_meet
+      module: Solution
+      status: proved
+    - source: "KernelLaw / Dicyclic.KernelLaw.fixed_error"
+      lean: Dicyclic.KernelLaw.fixed_error
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.corrected_test"
+      lean: Dicyclic.FlagLaw.corrected_test
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.level_of_valid"
+      lean: Dicyclic.FlagLaw.level_of_valid
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.upper_card"
+      lean: Dicyclic.FlagLaw.upper_card
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.upper_pos"
+      lean: Dicyclic.FlagLaw.upper_pos
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.corrected_coupled"
+      lean: Dicyclic.FlagLaw.corrected_coupled
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.split_flag"
+      lean: Dicyclic.FlagLaw.split_flag
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.split_pair"
+      lean: Dicyclic.FlagLaw.split_pair
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.cell_split"
+      lean: Dicyclic.FlagLaw.cell_split
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.index"
+      lean: Dicyclic.FlagLaw.index
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.perLift_restrict"
+      lean: Dicyclic.FlagLaw.perLift_restrict
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.perLift_eval"
+      lean: Dicyclic.FlagLaw.perLift_eval
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.lower_size"
+      lean: Dicyclic.FlagLaw.lower_size
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.sel_average"
+      lean: Dicyclic.FlagLaw.sel_average
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.lower_mass"
+      lean: Dicyclic.FlagLaw.lower_mass
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.cell_eval"
+      lean: Dicyclic.FlagLaw.cell_eval
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.corrected_one"
+      lean: Dicyclic.FlagLaw.corrected_one
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.corrected_linear"
+      lean: Dicyclic.FlagLaw.corrected_linear
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.mass_zero"
+      lean: Dicyclic.FlagLaw.mass_zero
+      module: Solution
+      status: proved
+    - source: "FlagLaw / Dicyclic.FlagLaw.level_test"
+      lean: Dicyclic.FlagLaw.level_test
+      module: Solution
+      status: proved
